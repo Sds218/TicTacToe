@@ -32,7 +32,7 @@ for(int i=0;i < 3; i++)
 
             }
  System.out.println();
-  display[row][col] ='X';
+  
         }
  display[row][col] ='X';
         
