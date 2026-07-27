@@ -4,6 +4,7 @@ public class game {
     public static void main(String args[]){
         Scanner lu = new Scanner(System.in);
         char[][] display = new char [3][3];
+
         for(int r=0;r < 3; r++){
             for(int col=0;col<3;col++)
             {
@@ -32,10 +33,9 @@ for(int i=0;i < 3; i++)
 
             }
  System.out.println();
-  
         }
- display[row][col] ='X';
-        
+
+        lu.close();
     }
     }
 
